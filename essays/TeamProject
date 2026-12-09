@@ -1,0 +1,104 @@
+---
+layout: project
+type: project
+image: img/food-fitness-landing.png
+title: "Food Fitness Feed"
+date: 2026
+published: true
+labels:
+  - Software Engineering
+  - Next.js
+  - ICS 314
+summary: "A site that helps UH students find affordable, nutritious food on Oahu. ICS 314 team final project."
+---
+
+<img class="img-fluid" src="../img/food-fitness-landing.png">
+
+**ICS 314 Final Project** · Team: Herman, Aaron, Miguel
+
+---
+
+## Project Ideas Considered
+
+We brainstormed three ideas and ranked them in this order:
+
+1. **Food Fitness Feed** (selected)
+2. Bathroom Raider
+3. AI Advisor
+
+---
+
+## Overview
+
+### Problem
+
+Most college students living near campus are new to the area. Not everyone has transportation every time they want to buy food, especially food that fits goals like losing weight or saving money. Many students also don't know which places near campus are worth trying.
+
+### Solution
+
+Food Fitness Feed is a website that helps students find food options anywhere on Oʻahu. Students enter their:
+
+- Budget
+- Nutritional goals
+- Dietary preferences and restrictions
+- Transportation options
+
+The site then recommends restaurants, grocery stores, and campus options that meet their needs, so students can find affordable, nutritious meals without researching unfamiliar places on their own.
+
+A **community dashboard** lets students with similar needs share their opinions of restaurants so others can read them before deciding.
+
+**Main features:**
+
+- Compare meal prices
+- Find nutritional information
+- Factor in travel distance to suggest better options
+
+---
+
+## Approach
+
+Food Fitness Feed is an interactive, island-wide information hub where users can search for healthy food alternatives that support their fitness goals. Users can filter by inputs such as cost, vegan options, and ingredients.
+
+To use the site, a user enters what they're looking for and browses the posts most relevant to their search. Each post includes:
+
+| Field    | Description                      |
+|----------|----------------------------------|
+| Calories | Nutritional content of the item  |
+| Rating   | Community rating                 |
+| Store    | Where to get it                  |
+| Cost     | Price of the item or meal        |
+
+### User Roles
+
+**Guest (not logged in)**
+- Search and browse posts with limited features
+
+**Registered user** (sign up with an `@hawaii.edu` email)
+- View the specific ingredients of an item or meal
+- Read other users' reviews of a post
+- Rate and give feedback on posts
+- Post their own recommendations for others
+- Favorite posts and use other minor features
+
+**Admin**
+- Flag inappropriate posts
+- Remove or ban users
+- Monitor content to protect users' personal information
+
+---
+
+## Use Case Ideas
+
+- A user who is not logged in looks for vendors within their budget
+- A logged-in user rates and writes reviews for vendors
+- A logged-in user sets dietary preferences and nutritional goals, then looks for matching vendors
+
+---
+
+## Beyond the Basics
+
+- Map of vendors
+- Vendor meal costs
+- Vendor operating hours
+- Student reviews and ratings for vendors (login required)
+- Vendor meal nutrition information
