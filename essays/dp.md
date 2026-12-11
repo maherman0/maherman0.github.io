@@ -26,6 +26,3 @@ In our Fuel for Thought project, we used several of these techniques. One was an
 
 Although people may overlook the power of design patterns, they saved me many times and helped make our application more functional and reliable for the students who use it.
 
----
-
-*AI disclosure: I used Claude (Anthropic) to brainstorm the kitchen comparison, to check which design patterns appear in our project's code, and to fix grammar and wording. The writing is my own.*
