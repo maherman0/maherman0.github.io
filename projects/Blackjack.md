@@ -7,11 +7,11 @@ date: 2025
 published: true
 labels:
   - Java
-  - Object Oriented Programming
+  - Object-Oriented Programming
 summary: "A Blackjack game that I developed for ICS 111."
 ---
 
-<img class="img-fluid" src="../img/BJ1.jpeg">
+<img class="img-fluid" src="../img/BJ1.jpeg" alt="Screenshot of the Blackjack game">
 
 
-For this project, I incorporated object oriented programming to create a simulation of the game Blackjack through having the Card, Dealer, and Hand classes to operate. The game supports player options such as doubling down, standing, and hitting based on the player's turn. This game serves as practice for users wanting to gamble in casinos without the need to input money. 
+For this project, I used object-oriented programming to create a simulation of the card game Blackjack, built around Card, Dealer, and Hand classes. The game supports player options such as hitting, standing, and doubling down on the player's turn. It lets players practice Blackjack without betting any real money. 
