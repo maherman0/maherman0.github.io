@@ -10,9 +10,9 @@ labels:
   - OOP
   
   
-summary: "A flashcard application for my ICS 211 final project"
+summary: "A flashcard application I built for my ICS 211 final project."
 ---
 
-<img class="img-fluid" src="../img/FC2.png">
+<img class="img-fluid" src="../img/FC2.png" alt="Screenshot of the Flashcards application">
 
-For this project, I incorporated object oriented programming to create a flashcard application allowing users to create, delete, or edit flashcards that can be stored for future uses. The app also consists of loading, ordering, and tracking the progress of the cards as well. 
+For this project, I used object-oriented programming to create a flashcard application that lets users create, edit, and delete flashcards and save them for future use. The app can also load saved cards, change their order, and track the user's progress through them. 
