@@ -1,45 +1,44 @@
 {
   "basics": {
     "name": "Herman Ma",
-    "label": "Student",
+    "label": "Computer Science Student",
     "picture": "https://github.com/maherman0.png",
     "email": "hma9@hawaii.edu",
     "phone": "808-778-8618",
     "website": "https://maherman0.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2029.",
+    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii at Manoa, and I expect to graduate in Spring 2029. I am interested in using software and artificial intelligence to improve health, nutrition, and education.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "maherman0", "url": "http://github.com/maherman0" },
       { "network": "linkedin", "username": "Herman Ma", "url": "https://www.linkedin.com/in/herman-ma-aab133317/" },
-      { "network": "instagram", "username": "molly", "url": "https://www.instagram.com/hxrman.m/" }
+      { "network": "instagram", "username": "hxrman.m", "url": "https://www.instagram.com/hxrman.m/" }
     ]
   },
   "interests": [
-    { "name": "Software engineering" },
+    { "name": "Software Engineering" },
     { "name": "Educational Technology" },
     { "name": "Generative AI" },
     { "name": "Machine Learning" },
-    { "name": "Data Science " }
+    { "name": "Data Science" }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "Java", "Javascript", "HTML", "CSS" ]
+      "keywords": [ "Java", "JavaScript", "TypeScript", "HTML", "CSS", "Bootstrap 5", "Node.js", "PostgreSQL" ]
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "Data entry", "Git/GitHub", "IT" ]
+      "keywords": [ "Git/GitHub", "VS Code", "ESLint", "Vercel", "IT support", "Data entry" ]
     }
   ],
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Spring, 2029)",
+      "area": "Computer Science (expected Spring 2029)",
       "studyType": "B.S.",
       "startDate": "2025-09-01",
       "endDate": "Present",
-      "courses": [ ICS 111, ICS 211, ICS 141, ICS 241
-      ]
+      "courses": [ "ICS 111", "ICS 211", "ICS 141", "ICS 241", "ICS 314" ]
     }
   ],
   "work": [
@@ -49,23 +48,38 @@
       "website": "",
       "startDate": "2024-08-01",
       "endDate": "2024-12-10",
-      "summary": "Taught a web development course to a class of middle schoolers",
+      "summary": "Taught a web development course to a class of middle school students.",
       "highlights": [
-        "Desinged a curriculum to teach HTML and CSS syntax and to build their own personal site",
-        "Created study and retention materials to help memorization"
+        "Designed a curriculum that taught HTML and CSS syntax and had students build their own personal websites",
+        "Created study guides and quizzes to help students remember new material"
       ]
     },
     {
-      "company": "Information Technology Intern",
-      "position": "Help Desk Consultant",
+      "company": "University of Hawaii Information Technology Services",
+      "position": "Information Technology Intern (Help Desk)",
       "website": "http://www.hawaii.edu/its/",
       "startDate": "2024-06-11",
       "endDate": "2024-07-25",
       "summary": "",
       "highlights": [
-        "Worked with a team of IT specialists in degugging hardware issues, fixing and installing TVs, tuning soundboards",
-        "Inputted data and Distributed technology to 1000 students"
-        
+        "Worked with a team of IT specialists to debug hardware issues, install and repair TVs, and tune soundboards",
+        "Entered data and distributed technology to 1,000 students"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Fuel for Thought",
+      "description": "ICS 314 team project: a web app that helps UH Manoa students find affordable, nutritious food near campus.",
+      "url": "https://fuel-for-thought.github.io/fuel-for-thought.io/",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-15",
+      "highlights": [
+        "Built student sign-up and sign-in with a PostgreSQL database, limited to UH email addresses",
+        "Added 34 dining locations with full menus, Geoapify maps, and the Generate a meal feature",
+        "Added a Contact us page and an admin inbox for student price reports",
+        "Wrote most of the team's merged pull requests"
       ]
     }
   ],
@@ -75,13 +89,13 @@
       "title": "Manoa Merit Scholarship",
       "date": "2025-Present",
       "awarder": "University of Hawaii",
-      "summary": "Scholarships awarded to incoming freshmen who maintained a high gpa"
+      "summary": "Awarded to incoming freshmen with a high GPA"
     },
     {
       "title": "CNS Achievement Scholarship",
-      "date": "2015",
+      "date": "2025",
       "awarder": "University of Hawaii College of Natural Sciences",
-      "summary": "Awarded to high achieving students to fund their studies"
+      "summary": "Awarded to high-achieving students to fund their studies"
     }
   ],
   "references": [
