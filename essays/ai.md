@@ -38,8 +38,8 @@ For my essays, I never really wanted to use artificial intelligence because the 
 
 For Fuel for Thought, ChatGPT helped me figure out what we needed to complete the project. Although I had a general idea of what we could add to the final project to make it a great complete user functioning app. I started thinking about what our app would need after launch, like adding a meal generator for users to generate quick meals or a map that users can use to find their restaurants from their location. That made it easier to find what was still needed or improved upon for the app. I still would have had to figure out what is an actual good decision that users could use or need.
 
-<a href="../img/fuel-for-thought/map.jpg" target="_blank">
-  <img class="img-fluid rounded mx-auto d-block my-4" width="800px" src="../img/fuel-for-thought/map.jpg" alt="Fuel for Thought map of places to eat near campus">
+<a href="../img/fuel-for-thought/Map.jpg" target="_blank">
+  <img class="img-fluid rounded mx-auto d-block my-4" width="800px" src="../img/fuel-for-thought/Map.jpg" alt="Fuel for Thought map of places to eat near campus">
 </a>
 
 <a href="../img/fuel-for-thought/find-food.jpg" target="_blank">
